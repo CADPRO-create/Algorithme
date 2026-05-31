@@ -1,0 +1,44 @@
+Algorithme AnalysePhrase
+
+Variables :
+    phrase : chaîne de caractères
+    i : entier
+    longueur : entier
+    mots : entier
+    voyelles : entier
+    caractere : caractère
+
+Début
+
+    Écrire "Entrez une phrase qui se termine par un point :"
+    Lire phrase
+
+    longueur ← 0
+    mots ← 1
+    voyelles ← 0
+    i ← 0
+
+    Répéter
+
+        caractere ← phrase[i]
+
+        longueur ← longueur + 1
+
+        Si caractere = " " Alors
+            mots ← mots + 1
+        Fin Si
+
+        Si caractere = "a" OU caractere = "e" OU caractere = "i" OU caractere = "o" OU caractere = "u" OU caractere = "y"
+           OU caractere = "A" OU caractere = "E" OU caractere = "I" OU caractere = "O" OU caractere = "U" OU caractere = "Y" Alors
+            voyelles ← voyelles + 1
+        Fin Si
+
+        i ← i + 1
+
+    Jusqu'à caractere = "."
+
+    Écrire "La longueur de la phrase est : ", longueur
+    Écrire "Le nombre de mots est : ", mots
+    Écrire "Le nombre de voyelles est : ", voyelles
+
+Fin
